@@ -1,10 +1,10 @@
 **Information**
 
-* [Home](https://github.com/hihain/UnigramMobile/wiki)
+* [[Home|Home]]
 
 
 ***
 
 **User Manual**
-* [Settings](https://github.com/hihain/UnigramMobile/wiki/User-Manual:-Settings)
-* [Proxy](https://github.com/hihain/UnigramMobile/wiki/Proxy)
+* [[Settings|User-Manual:-Settings]]
+* [[Proxy|Proxy]]
