@@ -7,4 +7,4 @@
 
 **User Manual**
 * [[Settings|User-Manual:-Settings]]
-* [[Proxy|Proxy]]
+* [[Proxy|User Manual: Proxy]]
