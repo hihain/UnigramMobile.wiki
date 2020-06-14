@@ -1,6 +1,6 @@
 ## Data and Storage
 ### Proxy Settings
-See: [[Proxy|Proxy]]
+See: [[Proxy|User Manual: Proxy]]
 
 
 ## Sticker
