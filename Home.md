@@ -11,7 +11,7 @@ On Windows 10 Mobile, it is the only Telegram client to support modern features 
 Unigram Mobile works on Windows 10 Mobile, current Unigram versions do not. It also features functions only possible on mobile phones.
 
 ### What do I need to run Unigram Mobile?
-To run Unigram Mobile you need Windows 10 Mobile Version 1703 [Build 15063] - Creators Update, or Windows 10 Mobile Version 1709 [Build 15254] - Fall Creators Update. 
+To run Unigram Mobile you need a Windows Phone with Windows 10 Mobile Version 1703 [Build 15063] - Creators Update, or Windows 10 Mobile Version 1709 [Build 15254] - Fall Creators Update. 
 
 ### How can I help with translations?
 Unigram Mobile uses the same translations as Telegram for Android, but uses its own terms if there is something missing.
