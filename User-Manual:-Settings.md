@@ -3,7 +3,7 @@
 See: [[Proxy|User Manual: Proxy]]
 
 
-## Sticker
+## Stickers and Masks
 ### Play Sticker Animation
 If disabled, stickers will be static within chats.
 
@@ -14,3 +14,17 @@ There are also previews you may see by long left click (long tap on touch device
 If disabled, stickers stop being animated after one cycle. They will be animated again once you scoll away and become visible again.
 
 Previews are not affected by this setting.
+
+## Chat Settings
+### Settings
+#### Show Formatting Buttons
+Shows buttons for text formatting and creating links below the chat input.
+
+### Typing
+#### Autocorrect misspelled words
+Same setting as in Windows settings, but only affects the keyboard within the Unigram Mobile application.
+Be aware: You cannot activate this setting only for Unigram Mobile if it is already switched off system wide. 
+
+#### Highlight misspelled words
+Same setting as in Windows settings, but only affects the keyboard within the Unigram Mobile application.
+Be aware: You cannot activate this setting only for Unigram Mobile if it is already switched off system wide. 
