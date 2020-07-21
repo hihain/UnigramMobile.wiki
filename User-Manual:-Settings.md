@@ -28,3 +28,12 @@ Be aware: You cannot activate this setting only for Unigram Mobile if it is alre
 #### Highlight misspelled words
 Same setting as in Windows settings, but only affects the keyboard within the Unigram Mobile application.
 Be aware: You cannot activate this setting only for Unigram Mobile if it is already switched off system wide. 
+
+## Notifications and Sounds
+###Badge Counter
+####Count Unread Messages
+This option decides whether a badge counter is shown on the live tile.
+You may decide to deactivate the badge if you are unhappy with the update rate that is decided by Windows 10 and may depend on your device' energy profile, your total number of tiles and if Unigram Mobile is running or not. Unigram Mobile updates the badge every time the number changes (incoming messages, etc.), but has absolutely no control on actual UI updates. Sorry.
+
+#### Include Muted Chats
+Additionally shows the unread messages of muted chats.
