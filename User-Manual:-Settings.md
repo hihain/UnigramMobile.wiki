@@ -16,6 +16,10 @@ If disabled, stickers stop being animated after one cycle. They will be animated
 Previews are not affected by this setting.
 
 ## Chat Settings
+### Message text size
+#### Auto-Night Mode
+This setting changes your theme depending on the time on Unigram Mobile startup. The theme does not change automatically on a running Unigram Mobile instance.
+
 ### Settings
 #### Show Formatting Buttons
 Shows buttons for text formatting and creating links below the chat input.
